@@ -15,7 +15,7 @@ const queryClient = new QueryClient();
 if (!projectId) throw new Error('Project ID is not defined');
 
 const config = createConfig({
-  chains: [sophonTestnet],
+  chains: [{ ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } }],
   transports: {
     [sophonTestnet.id]: http(),
   },

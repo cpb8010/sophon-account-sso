@@ -101,7 +101,7 @@ export function useERC20Approval(args: UseERC20ApprovalArgs) {
         functionName: 'approve',
         args: [spender as `0x${string}`, amount],
         // TODO: review this
-        chain: sophonTestnet,
+        chain: { ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } },
         account: userAddress as `0x${string}`,
       } as const);
     } catch (err) {

@@ -43,7 +43,7 @@ export interface SophonContextConfig {
 
 export const SophonContext = createContext<SophonContextConfig>({
   partnerId: '',
-  chain: sophonTestnet,
+  chain: { ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } },
   setAccount: () => {},
   disconnect: () => {},
   hasInternet: false,

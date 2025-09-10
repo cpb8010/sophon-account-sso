@@ -41,11 +41,10 @@ export const CONTRACTS =
   CHAIN_CONTRACTS[env.NEXT_PUBLIC_CHAIN_ID.toString() as ChainId];
 
 export const CHAIN_ID_TO_CHAIN: Record<ChainId, Chain> = {
-  // '531050104': {
-  //   ...sophonTestnet,
-  //   rpcUrls: { default: { http: ['http://0.0.0.0:8011'] } },
-  // },
-  '531050104': sophonTestnet,
+  '531050104': {
+     ...sophonTestnet,
+     rpcUrls: { default: { http: ['http://0.0.0.0:8011'] } },
+   },
   '50104': sophon,
 };
 

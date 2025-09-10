@@ -10,7 +10,7 @@ import { createConfig, http, WagmiProvider } from 'wagmi';
 
 // Wagmi config
 export const config = createConfig({
-  chains: [sophonTestnet],
+  chains: [{ ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } }],
   connectors: [],
   transports: {
     [sophonTestnet.id]: http(),

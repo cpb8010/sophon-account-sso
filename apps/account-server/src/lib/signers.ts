@@ -27,7 +27,7 @@ export async function validateSmartAccountSignature(
   contractAddress: string,
 ): Promise<boolean> {
   const publicClient = createPublicClient({
-    chain: sophonTestnet,
+    chain: { ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } },
     transport: http(),
   });
 

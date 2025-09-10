@@ -134,7 +134,7 @@ export class AuthService {
 			types: typedData.types,
 			primaryType: typedData.primaryType,
 			message: typedData.message,
-			chain: sophonTestnet,
+			chain: { ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } },
 		});
 
 		if (!isValid) {

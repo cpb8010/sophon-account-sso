@@ -4,7 +4,7 @@ import { EIP1271_ABI } from '@/abi/eip1271';
 
 // Create a public client for blockchain interactions
 const publicClient = createPublicClient({
-  chain: sophonTestnet,
+  chain: { ...sophonTestnet, rpcUrls: { default: { http: ['http://localhost:8011'] } } },
   transport: http(),
 });
 

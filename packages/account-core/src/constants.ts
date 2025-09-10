@@ -18,7 +18,7 @@ export const AccountServerURL: Record<SophonNetworkType, string> = {
  */
 export const AvailableRPCURL: Record<SophonNetworkType, string> = {
   mainnet: 'https://rpc.sophon.xyz',
-  testnet: 'https://rpc.testnet.sophon.xyz',
+  testnet: 'http://localhost:8011',
 };
 
 /**
